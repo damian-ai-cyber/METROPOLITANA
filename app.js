@@ -1,1 +1,2 @@
 pera 
+pan
